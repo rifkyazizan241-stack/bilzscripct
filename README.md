@@ -1,0 +1,2 @@
+# bilzscripct
+DIGUNAKAN SEBAIK MUNGKIN 
